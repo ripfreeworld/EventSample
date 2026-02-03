@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>EventSample</RootNamespace>
+    
+    <!-- Project Metadata -->
+    <Title>Event Sample - C# Observer Pattern Demo</Title>
+    <Description>A comprehensive demonstration of the Observer pattern using C# events, delegates, and modern architecture patterns.</Description>
+    <Authors>Your Name</Authors>
+    <Version>2.0.0</Version>
+    
+    <!-- Documentation -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <!-- Folder structure documentation -->
+  <!--
+    Project Structure:
+    ==================
+    
+    /Abstractions     - Interfaces and contracts (ITemperaturePublisher, ITemperatureSubscriber, IAlertService)
+    /Events           - Event argument classes (SensorEventArgs, TemperatureChangedEventArgs)
+    /Publishers       - Event publishers/subjects (TemperaturePublisherBase, Thermostat)
+    /Subscribers      - Event subscribers/observers (TemperatureSubscriberBase, Heater, Logger, Cooler, AlertSystem)
+    /Services         - Service implementations (ConsoleAlertService, CompositeAlertService)
+    /Demo             - Demonstration code (EventDemo)
+    
+    Extension Points:
+    =================
+    
+    1. Add new publishers by inheriting from TemperaturePublisherBase
+    2. Add new subscribers by inheriting from TemperatureSubscriberBase
+    3. Add new alert services by implementing IAlertService
+    4. Add new event types by inheriting from SensorEventArgs
+  -->
+
+</Project>
